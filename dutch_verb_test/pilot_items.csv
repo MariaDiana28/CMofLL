@@ -1,0 +1,41 @@
+item_id,lemma,verb_type,prompt,correct,overregularised,present,review_status
+lopen_1,lopen,irregular,vandaag loopt hij naar huis maar gisteren ,liep,loopte,loopt,draft_needs_Dutch_speaker_review
+lopen_2,lopen,irregular,meestal loopt hij naar huis maar vorige week ,liep,loopte,loopt,draft_needs_Dutch_speaker_review
+slapen_1,slapen,irregular,vandaag slaapt hij in bed maar gisteren ,sliep,slaapte,slaapt,draft_needs_Dutch_speaker_review
+slapen_2,slapen,irregular,meestal slaapt hij in bed maar vorige week ,sliep,slaapte,slaapt,draft_needs_Dutch_speaker_review
+eten_1,eten,irregular,vandaag eet hij een appel maar gisteren ,at,eette,eet,draft_needs_Dutch_speaker_review
+eten_2,eten,irregular,meestal eet hij een appel maar vorige week ,at,eette,eet,draft_needs_Dutch_speaker_review
+drinken_1,drinken,irregular,vandaag drinkt hij een glas melk maar gisteren ,dronk,drinkte,drinkt,draft_needs_Dutch_speaker_review
+drinken_2,drinken,irregular,meestal drinkt hij een glas melk maar vorige week ,dronk,drinkte,drinkt,draft_needs_Dutch_speaker_review
+zingen_1,zingen,irregular,vandaag zingt hij een liedje maar gisteren ,zong,zingde,zingt,draft_needs_Dutch_speaker_review
+zingen_2,zingen,irregular,meestal zingt hij een liedje maar vorige week ,zong,zingde,zingt,draft_needs_Dutch_speaker_review
+springen_1,springen,irregular,vandaag springt hij over de plas maar gisteren ,sprong,springde,springt,draft_needs_Dutch_speaker_review
+springen_2,springen,irregular,meestal springt hij over de plas maar vorige week ,sprong,springde,springt,draft_needs_Dutch_speaker_review
+vallen_1,vallen,irregular,vandaag valt hij op de grond maar gisteren ,viel,valde,valt,draft_needs_Dutch_speaker_review
+vallen_2,vallen,irregular,meestal valt hij op de grond maar vorige week ,viel,valde,valt,draft_needs_Dutch_speaker_review
+komen_1,komen,irregular,vandaag komt hij op bezoek maar gisteren ,kwam,komde,komt,draft_needs_Dutch_speaker_review
+komen_2,komen,irregular,meestal komt hij op bezoek maar vorige week ,kwam,komde,komt,draft_needs_Dutch_speaker_review
+kijken_1,kijken,irregular,vandaag kijkt hij naar de vogels maar gisteren ,keek,kijkte,kijkt,draft_needs_Dutch_speaker_review
+kijken_2,kijken,irregular,meestal kijkt hij naar de vogels maar vorige week ,keek,kijkte,kijkt,draft_needs_Dutch_speaker_review
+lezen_1,lezen,irregular,vandaag leest hij een boek maar gisteren ,las,leesde,leest,draft_needs_Dutch_speaker_review
+lezen_2,lezen,irregular,meestal leest hij een boek maar vorige week ,las,leesde,leest,draft_needs_Dutch_speaker_review
+geven_1,geven,irregular,vandaag geeft hij een kus aan mama maar gisteren ,gaf,geefde,geeft,draft_needs_Dutch_speaker_review
+geven_2,geven,irregular,meestal geeft hij een kus aan mama maar vorige week ,gaf,geefde,geeft,draft_needs_Dutch_speaker_review
+nemen_1,nemen,irregular,vandaag neemt hij de bus naar school maar gisteren ,nam,neemde,neemt,draft_needs_Dutch_speaker_review
+nemen_2,nemen,irregular,meestal neemt hij de bus naar school maar vorige week ,nam,neemde,neemt,draft_needs_Dutch_speaker_review
+maken_1,maken,regular,vandaag maakt hij een tekening maar gisteren ,maakte,,maakt,draft_needs_Dutch_speaker_review
+maken_2,maken,regular,meestal maakt hij een tekening maar vorige week ,maakte,,maakt,draft_needs_Dutch_speaker_review
+spelen_1,spelen,regular,vandaag speelt hij met de blokken maar gisteren ,speelde,,speelt,draft_needs_Dutch_speaker_review
+spelen_2,spelen,regular,meestal speelt hij met de blokken maar vorige week ,speelde,,speelt,draft_needs_Dutch_speaker_review
+werken_1,werken,regular,vandaag werkt hij in de tuin maar gisteren ,werkte,,werkt,draft_needs_Dutch_speaker_review
+werken_2,werken,regular,meestal werkt hij in de tuin maar vorige week ,werkte,,werkt,draft_needs_Dutch_speaker_review
+wonen_1,wonen,regular,vandaag woont hij in een klein huis maar gisteren ,woonde,,woont,draft_needs_Dutch_speaker_review
+wonen_2,wonen,regular,meestal woont hij in een klein huis maar vorige week ,woonde,,woont,draft_needs_Dutch_speaker_review
+leren_1,leren,regular,vandaag leert hij een nieuw woord maar gisteren ,leerde,,leert,draft_needs_Dutch_speaker_review
+leren_2,leren,regular,meestal leert hij een nieuw woord maar vorige week ,leerde,,leert,draft_needs_Dutch_speaker_review
+pakken_1,pakken,regular,vandaag pakt hij een rode bal maar gisteren ,pakte,,pakt,draft_needs_Dutch_speaker_review
+pakken_2,pakken,regular,meestal pakt hij een rode bal maar vorige week ,pakte,,pakt,draft_needs_Dutch_speaker_review
+praten_1,praten,regular,vandaag praat hij met mama maar gisteren ,praatte,,praat,draft_needs_Dutch_speaker_review
+praten_2,praten,regular,meestal praat hij met mama maar vorige week ,praatte,,praat,draft_needs_Dutch_speaker_review
+fietsen_1,fietsen,regular,vandaag fietst hij naar school maar gisteren ,fietste,,fietst,draft_needs_Dutch_speaker_review
+fietsen_2,fietsen,regular,meestal fietst hij naar school maar vorige week ,fietste,,fietst,draft_needs_Dutch_speaker_review

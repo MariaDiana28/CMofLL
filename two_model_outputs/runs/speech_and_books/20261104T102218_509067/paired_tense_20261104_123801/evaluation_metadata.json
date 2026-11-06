@@ -1,0 +1,163 @@
+{
+  "evaluation_status": "constructed development probes; needs Dutch review",
+  "pairs_sha256": "50590d67f36641b0b66c6f5bc2e2f5e42c760eddd35e5d8a301bafe7fb1aa6d8",
+  "scoring": "log P(candidate + dot | BOS + prompt); no EOS",
+  "device": "cpu",
+  "torch_version": "2.7.1+cpu",
+  "checkpoints": [
+    {
+      "path": "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_000000.pt",
+      "condition": "speech_and_books",
+      "step": 0,
+      "epoch": 0.0,
+      "vocabulary_size": 143,
+      "validation_domain_losses": {
+        "speech": 4.943489299545616,
+        "books": 4.9477988637359624
+      }
+    },
+    {
+      "path": "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_000250.pt",
+      "condition": "speech_and_books",
+      "step": 250,
+      "epoch": 0.08116883116883117,
+      "vocabulary_size": 143,
+      "validation_domain_losses": {
+        "speech": 2.0642404621813726,
+        "books": 2.3975607625634905
+      }
+    },
+    {
+      "path": "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_000500.pt",
+      "condition": "speech_and_books",
+      "step": 500,
+      "epoch": 0.16233766233766234,
+      "vocabulary_size": 143,
+      "validation_domain_losses": {
+        "speech": 1.8259184161008757,
+        "books": 2.098999470268465
+      }
+    },
+    {
+      "path": "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_000750.pt",
+      "condition": "speech_and_books",
+      "step": 750,
+      "epoch": 0.2435064935064935,
+      "vocabulary_size": 143,
+      "validation_domain_losses": {
+        "speech": 1.7056244710834063,
+        "books": 1.9936303386334961
+      }
+    },
+    {
+      "path": "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_001000.pt",
+      "condition": "speech_and_books",
+      "step": 1000,
+      "epoch": 0.3246753246753247,
+      "vocabulary_size": 143,
+      "validation_domain_losses": {
+        "speech": 1.6256016656956824,
+        "books": 1.906106273938552
+      }
+    },
+    {
+      "path": "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_001250.pt",
+      "condition": "speech_and_books",
+      "step": 1250,
+      "epoch": 0.40584415584415584,
+      "vocabulary_size": 143,
+      "validation_domain_losses": {
+        "speech": 1.5595868581125982,
+        "books": 1.8507086851305918
+      }
+    },
+    {
+      "path": "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_001500.pt",
+      "condition": "speech_and_books",
+      "step": 1500,
+      "epoch": 0.487012987012987,
+      "vocabulary_size": 143,
+      "validation_domain_losses": {
+        "speech": 1.5163680201241354,
+        "books": 1.7963177763645675
+      }
+    },
+    {
+      "path": "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_001750.pt",
+      "condition": "speech_and_books",
+      "step": 1750,
+      "epoch": 0.5681818181818182,
+      "vocabulary_size": 143,
+      "validation_domain_losses": {
+        "speech": 1.4768410888808898,
+        "books": 1.7554524831891236
+      }
+    },
+    {
+      "path": "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_002000.pt",
+      "condition": "speech_and_books",
+      "step": 2000,
+      "epoch": 0.6493506493506493,
+      "vocabulary_size": 143,
+      "validation_domain_losses": {
+        "speech": 1.4454896606840808,
+        "books": 1.7196708526439766
+      }
+    },
+    {
+      "path": "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_002250.pt",
+      "condition": "speech_and_books",
+      "step": 2250,
+      "epoch": 0.7305194805194806,
+      "vocabulary_size": 143,
+      "validation_domain_losses": {
+        "speech": 1.4218886934038146,
+        "books": 1.6936530464248722
+      }
+    },
+    {
+      "path": "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_002500.pt",
+      "condition": "speech_and_books",
+      "step": 2500,
+      "epoch": 0.8116883116883117,
+      "vocabulary_size": 143,
+      "validation_domain_losses": {
+        "speech": 1.4010425590658067,
+        "books": 1.6681621060015825
+      }
+    },
+    {
+      "path": "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_002750.pt",
+      "condition": "speech_and_books",
+      "step": 2750,
+      "epoch": 0.8928571428571429,
+      "vocabulary_size": 143,
+      "validation_domain_losses": {
+        "speech": 1.3838176630812697,
+        "books": 1.648185718960143
+      }
+    },
+    {
+      "path": "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_003000.pt",
+      "condition": "speech_and_books",
+      "step": 3000,
+      "epoch": 0.974025974025974,
+      "vocabulary_size": 143,
+      "validation_domain_losses": {
+        "speech": 1.3637916215030519,
+        "books": 1.6350599575483078
+      }
+    },
+    {
+      "path": "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_003080.pt",
+      "condition": "speech_and_books",
+      "step": 3080,
+      "epoch": 1.0,
+      "vocabulary_size": 143,
+      "validation_domain_losses": {
+        "speech": 1.3592805491165585,
+        "books": 1.626008384400884
+      }
+    }
+  ]
+}

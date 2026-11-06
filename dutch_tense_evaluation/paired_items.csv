@@ -1,0 +1,41 @@
+pair_id,lemma,verb_type,past_prompt,present_prompt,past_form,present_form,overregularised_form,review_status
+lopen_know,lopen,irregular,ik weet dat hij gisteren naar huis ,ik weet dat hij nu naar huis ,liep,loopt,loopte,draft_needs_Dutch_review
+lopen_say,lopen,irregular,mama zegt dat hij gisteren naar huis ,mama zegt dat hij nu naar huis ,liep,loopt,loopte,draft_needs_Dutch_review
+slapen_know,slapen,irregular,ik weet dat hij gisteren in bed ,ik weet dat hij nu in bed ,sliep,slaapt,slaapte,draft_needs_Dutch_review
+slapen_say,slapen,irregular,mama zegt dat hij gisteren in bed ,mama zegt dat hij nu in bed ,sliep,slaapt,slaapte,draft_needs_Dutch_review
+eten_know,eten,irregular,ik weet dat hij gisteren een appel ,ik weet dat hij nu een appel ,at,eet,eette,draft_needs_Dutch_review
+eten_say,eten,irregular,mama zegt dat hij gisteren een appel ,mama zegt dat hij nu een appel ,at,eet,eette,draft_needs_Dutch_review
+drinken_know,drinken,irregular,ik weet dat hij gisteren een glas melk ,ik weet dat hij nu een glas melk ,dronk,drinkt,drinkte,draft_needs_Dutch_review
+drinken_say,drinken,irregular,mama zegt dat hij gisteren een glas melk ,mama zegt dat hij nu een glas melk ,dronk,drinkt,drinkte,draft_needs_Dutch_review
+zingen_know,zingen,irregular,ik weet dat hij gisteren een liedje ,ik weet dat hij nu een liedje ,zong,zingt,zingde,draft_needs_Dutch_review
+zingen_say,zingen,irregular,mama zegt dat hij gisteren een liedje ,mama zegt dat hij nu een liedje ,zong,zingt,zingde,draft_needs_Dutch_review
+springen_know,springen,irregular,ik weet dat hij gisteren over de plas ,ik weet dat hij nu over de plas ,sprong,springt,springde,draft_needs_Dutch_review
+springen_say,springen,irregular,mama zegt dat hij gisteren over de plas ,mama zegt dat hij nu over de plas ,sprong,springt,springde,draft_needs_Dutch_review
+vallen_know,vallen,irregular,ik weet dat hij gisteren op de grond ,ik weet dat hij nu op de grond ,viel,valt,valde,draft_needs_Dutch_review
+vallen_say,vallen,irregular,mama zegt dat hij gisteren op de grond ,mama zegt dat hij nu op de grond ,viel,valt,valde,draft_needs_Dutch_review
+komen_know,komen,irregular,ik weet dat hij gisteren op bezoek ,ik weet dat hij nu op bezoek ,kwam,komt,komde,draft_needs_Dutch_review
+komen_say,komen,irregular,mama zegt dat hij gisteren op bezoek ,mama zegt dat hij nu op bezoek ,kwam,komt,komde,draft_needs_Dutch_review
+kijken_know,kijken,irregular,ik weet dat hij gisteren naar de vogels ,ik weet dat hij nu naar de vogels ,keek,kijkt,kijkte,draft_needs_Dutch_review
+kijken_say,kijken,irregular,mama zegt dat hij gisteren naar de vogels ,mama zegt dat hij nu naar de vogels ,keek,kijkt,kijkte,draft_needs_Dutch_review
+lezen_know,lezen,irregular,ik weet dat hij gisteren een boek ,ik weet dat hij nu een boek ,las,leest,leesde,draft_needs_Dutch_review
+lezen_say,lezen,irregular,mama zegt dat hij gisteren een boek ,mama zegt dat hij nu een boek ,las,leest,leesde,draft_needs_Dutch_review
+geven_know,geven,irregular,ik weet dat hij gisteren een kus aan mama ,ik weet dat hij nu een kus aan mama ,gaf,geeft,geefde,draft_needs_Dutch_review
+geven_say,geven,irregular,mama zegt dat hij gisteren een kus aan mama ,mama zegt dat hij nu een kus aan mama ,gaf,geeft,geefde,draft_needs_Dutch_review
+nemen_know,nemen,irregular,ik weet dat hij gisteren de bus naar school ,ik weet dat hij nu de bus naar school ,nam,neemt,neemde,draft_needs_Dutch_review
+nemen_say,nemen,irregular,mama zegt dat hij gisteren de bus naar school ,mama zegt dat hij nu de bus naar school ,nam,neemt,neemde,draft_needs_Dutch_review
+maken_know,maken,regular,ik weet dat hij gisteren een tekening ,ik weet dat hij nu een tekening ,maakte,maakt,,draft_needs_Dutch_review
+maken_say,maken,regular,mama zegt dat hij gisteren een tekening ,mama zegt dat hij nu een tekening ,maakte,maakt,,draft_needs_Dutch_review
+spelen_know,spelen,regular,ik weet dat hij gisteren met de blokken ,ik weet dat hij nu met de blokken ,speelde,speelt,,draft_needs_Dutch_review
+spelen_say,spelen,regular,mama zegt dat hij gisteren met de blokken ,mama zegt dat hij nu met de blokken ,speelde,speelt,,draft_needs_Dutch_review
+werken_know,werken,regular,ik weet dat hij gisteren in de tuin ,ik weet dat hij nu in de tuin ,werkte,werkt,,draft_needs_Dutch_review
+werken_say,werken,regular,mama zegt dat hij gisteren in de tuin ,mama zegt dat hij nu in de tuin ,werkte,werkt,,draft_needs_Dutch_review
+wonen_know,wonen,regular,ik weet dat hij gisteren in een klein huis ,ik weet dat hij nu in een klein huis ,woonde,woont,,draft_needs_Dutch_review
+wonen_say,wonen,regular,mama zegt dat hij gisteren in een klein huis ,mama zegt dat hij nu in een klein huis ,woonde,woont,,draft_needs_Dutch_review
+leren_know,leren,regular,ik weet dat hij gisteren een nieuw woord ,ik weet dat hij nu een nieuw woord ,leerde,leert,,draft_needs_Dutch_review
+leren_say,leren,regular,mama zegt dat hij gisteren een nieuw woord ,mama zegt dat hij nu een nieuw woord ,leerde,leert,,draft_needs_Dutch_review
+pakken_know,pakken,regular,ik weet dat hij gisteren een rode bal ,ik weet dat hij nu een rode bal ,pakte,pakt,,draft_needs_Dutch_review
+pakken_say,pakken,regular,mama zegt dat hij gisteren een rode bal ,mama zegt dat hij nu een rode bal ,pakte,pakt,,draft_needs_Dutch_review
+praten_know,praten,regular,ik weet dat hij gisteren met mama ,ik weet dat hij nu met mama ,praatte,praat,,draft_needs_Dutch_review
+praten_say,praten,regular,mama zegt dat hij gisteren met mama ,mama zegt dat hij nu met mama ,praatte,praat,,draft_needs_Dutch_review
+fietsen_know,fietsen,regular,ik weet dat hij gisteren naar school ,ik weet dat hij nu naar school ,fietste,fietst,,draft_needs_Dutch_review
+fietsen_say,fietsen,regular,mama zegt dat hij gisteren naar school ,mama zegt dat hij nu naar school ,fietste,fietst,,draft_needs_Dutch_review

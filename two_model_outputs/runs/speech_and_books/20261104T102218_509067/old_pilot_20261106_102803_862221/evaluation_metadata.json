@@ -1,0 +1,23 @@
+{
+  "test_sha256": "a59fbb5bf919b7e5e56951db84b005a23af7523f47aeec0eee03f878462d37fb",
+  "torch_version": "2.7.1+cpu",
+  "device": "cpu",
+  "scoring": "sum log P(candidate characters + trailing space | BOS + prompt)",
+  "status": "constructed pilot; not a validated final test",
+  "checkpoints": [
+    "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_000000.pt",
+    "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_000250.pt",
+    "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_000500.pt",
+    "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_000750.pt",
+    "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_001000.pt",
+    "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_001250.pt",
+    "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_001500.pt",
+    "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_001750.pt",
+    "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_002000.pt",
+    "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_002250.pt",
+    "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_002500.pt",
+    "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_002750.pt",
+    "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_003000.pt",
+    "D:\\CMofLL\\two_model_outputs\\runs\\speech_and_books\\20261104T102218_509067\\checkpoints\\step_003080.pt"
+  ]
+}
