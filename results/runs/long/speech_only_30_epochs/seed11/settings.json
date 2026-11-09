@@ -1,0 +1,35 @@
+{
+  "condition": "speech_only",
+  "seed": 11,
+  "hidden": 512,
+  "layers": 2,
+  "dropout": 0.2,
+  "lr": 0.001,
+  "batch_size": 64,
+  "epochs": 30,
+  "mode": "final",
+  "patience": 2,
+  "eval_every": 1500,
+  "output": "C:\\Users\\cagan\\Desktop\\Storage\\CMoLL\\CMofLL\\results\\runs\\long\\speech_only_30_epochs\\seed11",
+  "limit": 0,
+  "curriculum": "none",
+  "device": "cuda",
+  "config": {
+    "vocab_size": 77,
+    "embedding_dim": 64,
+    "hidden_size": 512,
+    "num_layers": 2,
+    "dropout": 0.2
+  },
+  "steps_per_epoch": 4466,
+  "training_characters": 5590919,
+  "curriculum_stage_ends": null,
+  "curriculum_age_edges_months": [
+    24,
+    30,
+    36,
+    42,
+    48,
+    60
+  ]
+}

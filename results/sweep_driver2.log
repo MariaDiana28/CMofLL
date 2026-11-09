@@ -1,0 +1,6 @@
+skip (already finished) h256_lr0.001_do0.2
+skip (already finished) h256_lr0.002_do0.2
+start h512_lr0.001_do0.2
+start h512_lr0.002_do0.3
+done h512_lr0.002_do0.3 exit 3221226505
+h512_lr0.002_do0.3 failed; see its log

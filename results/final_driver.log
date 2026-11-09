@@ -1,0 +1,12 @@
+start speech_only/seed11
+done speech_only/seed11 exit 3221226505
+start speech_only/seed22
+done speech_only/seed22 exit 3221226505
+start speech_only/seed33
+done speech_only/seed33 exit 3221226505
+start speech_and_books/seed11
+done speech_and_books/seed11 exit 3221226505
+start speech_and_books/seed22
+done speech_and_books/seed22 exit 3221226505
+start speech_and_books/seed33
+done speech_and_books/seed33 exit 3221226505

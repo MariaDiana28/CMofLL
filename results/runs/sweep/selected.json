@@ -1,0 +1,9 @@
+{
+  "hidden": 512,
+  "lr": 0.001,
+  "dropout": 0.2,
+  "name": "h512_lr0.001_do0.2",
+  "best_epoch": 11,
+  "best_speech_validation_loss": 1.0579224042654498,
+  "books_validation_loss_at_best": 2.7039043848113264
+}

@@ -1,0 +1,9 @@
+source,verb_class,simple_past_tokens,participle,present,overregularised,hybrid,simple_past_share
+adults_all_raw,irregular,2430,3891,12708,30,4,0.3844328429046037
+adults_all_raw,regular,785,2126,3164,0,0,0.269666781174854
+children_all,irregular,3567,2352,10114,590,81,0.6026355803345159
+children_all,regular,945,1105,2433,0,0,0.4609756097560976
+speech_and_books_train,irregular,6641,2974,10604,11,6,0.6906916276651066
+speech_and_books_train,regular,1468,1370,2541,0,0,0.5172656800563777
+speech_only_train,irregular,1911,2981,9833,22,4,0.3906377759607523
+speech_only_train,regular,612,1653,2508,0,0,0.27019867549668874

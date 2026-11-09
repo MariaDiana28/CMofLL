@@ -1,104 +1,53 @@
-# Paired Dutch tense evaluation, development version
+# Past tense overregularisation in Dutch
 
-This package evaluates the trained LSTM checkpoints from our notebook without retraining. It contains evaluate_tense.py and paired_items.csv. Extract the dutch_tense_evaluation folder beside your notebook.
+Group 10: Çağan Kılınç, Maria-Diana Ene, Patrycja Michniewska, Qiuhua Wu.
 
-There are 20 verbs, two template frames per verb, and two contexts per frame: 40 pairs / 80 contexts. The templates are subordinate clauses so the candidate verb can appear after its complement, with no earlier repetition of the target verb.
+Can a character-level LSTM learn Dutch past tense forms from child-directed speech without being given verb pairs, and does it overregularise irregular verbs (*loopte* for *liep*, *geloopt* for *gelopen*) the way Dutch children do? See `Project Proposal Overregularisation in Dutch.pdf`.
 
-Example:
-- Past cue: `ik weet dat hij gisteren naar huis `
-- Present cue: `ik weet dat hij nu naar huis `
-- Same candidates in both: `liep`, `loopt`, `loopte`.
+**Results and write-up: [results/REPORT.md](results/REPORT.md).**
 
-The candidate completes the sentence, for example `ik weet dat hij gisteren naar huis liep.` The complement helps identify a plausible action, but does not uniquely specify a verb. This is preference among supplied alternatives, not unconstrained word production.
+## Repository layout
 
-## Run in the existing notebook
+| Path | What it is |
+|---|---|
+| `babylm_nld_group_walkthrough.ipynb` | Data preparation walkthrough: loads BabyLM-nld, separates adult / child / other speakers, cleans and splits adult speech 80/10/10 by recording, prepares children's books, and writes `two_model_outputs/*.csv`. Also contains the first one-epoch pilot model. |
+| `two_model_outputs/` | Prepared data from the notebook (the pipeline reads these files) and the pilot run. |
+| `pipeline/verbs.py` | Verb inventory: 49 irregular and 24 regular verbs plus 21 nonce verbs, with correct, present and overregularised forms. |
+| `pipeline/make_items.py` | Builds the frozen evaluation set `results/items/evaluation_items.csv` (1,692 prompts). |
+| `pipeline/corpus_counts.py` | Simple past vs. perfect counts, per-verb training frequencies, and the child benchmark (children's overregularisations by verb and age). |
+| `pipeline/train.py` | Trains one LSTM and scores every probe at log-spaced checkpoints during training. |
+| `pipeline/run_experiments.py` | Hyperparameter sweep on validation loss, then the final runs (2 conditions × 3 seeds). |
+| `pipeline/analyze.py` | Tests H1–H4 and novel-verb generalisation; writes `results/tables/` and `results/figures/`. |
+| `dutch_verb_test/`, `dutch_tense_evaluation/` | Earlier pilot evaluators for the notebook's checkpoints (development only). |
 
-```python
-from pathlib import Path
-from datetime import datetime
-import subprocess
-import sys
-import pandas as pd
+## Reproducing everything
 
-if mixed_experiment["run_dir"] is None:
-    raise ValueError("Set the run folder for your completed mixed model first.")
+```bash
+# Environment. A CUDA build of PyTorch is strongly recommended (CPU is ~50x slower).
+python -m venv .venv
+.venv/Scripts/python -m pip install torch --index-url https://download.pytorch.org/whl/cu128
+.venv/Scripts/python -m pip install -r requirements.txt
 
-run_folder = Path(mixed_experiment["run_dir"])
-output_folder = run_folder / ("paired_tense_" + datetime.now().strftime("%Y%m%d_%H%M%S_%f"))
-
-command = [
-    sys.executable,
-    "dutch_tense_evaluation/evaluate_tense.py",
-    "--pairs", "dutch_tense_evaluation/paired_items.csv",
-    "--checkpoints", str(run_folder / "checkpoints"),
-    "--output", str(output_folder),
-    "--trust-local-checkpoints",
-]
-
-# Stream checkpoint progress into the notebook rather than hiding all output
-# until the subprocess finishes. The script prints with flush=True.
-with subprocess.Popen(
-    command,
-    stdout=subprocess.PIPE,
-    stderr=subprocess.STDOUT,
-    text=True,
-    encoding="utf-8",
-    errors="replace",
-) as process:
-    for line in process.stdout:
-        print(line, end="", flush=True)
-    return_code = process.wait()
-
-if return_code != 0:
-    raise RuntimeError("Evaluation failed. Read the error printed above.")
-
-paired_summary = pd.read_csv(output_folder / "paired_summary.csv")
-context_summary = pd.read_csv(output_folder / "context_summary.csv")
-last_step = paired_summary["step"].max()
-print("Final checkpoint, paired measures:")
-display(paired_summary.loc[paired_summary["step"] == last_step])
-print("Final checkpoint, context choices:")
-display(context_summary.loc[context_summary["step"] == last_step])
-print("All results:", output_folder)
+# 1. Prepared data: run the notebook once (or use the committed two_model_outputs/*.csv).
+# 2. Evaluation items and corpus counts (seconds).
+.venv/Scripts/python pipeline/make_items.py
+.venv/Scripts/python pipeline/corpus_counts.py
+# 3. Sweep, select on validation loss, then final runs (RTX 5070 laptop GPU: the six final runs take
+#    about 2.6 hours one at a time; the 12-epoch sweep takes several hours more).
+.venv/Scripts/python pipeline/run_experiments.py all --parallel 2
+# 4. Analysis, tables and figures.
+.venv/Scripts/python pipeline/analyze.py
+.venv/Scripts/python pipeline/plot_learning_curves.py
+# 5. Optional H3 follow-up: age-ordered input (3 seeds) and 30-epoch training (1 seed), about 2.5 hours.
+.venv/Scripts/python pipeline/run_experiments.py followups --parallel 1 --eval-every 1500
+.venv/Scripts/python pipeline/analyze_u_shape.py
 ```
 
-Use the same environment that trained the model. If you restarted the kernel, assign run_folder directly to your actual run path instead of rebuilding the model just to obtain the path. For speech-only evaluation, use the speech experiment's folder in a separate invocation. Check that both models know every evaluation character. The script rejects unknowns and never adds tokens or rewrites prompts.
+Run more than two trainings at once on an 8 GB GPU only after checking memory: four parallel runs spilled into shared memory and slowed down about 50×.
 
-Only load your own trusted checkpoints: the notebook stores Python/NumPy state, so the script uses full pickle loading. Running the external script does not change the model in the notebook.
+## Design decisions in brief
 
-## Scoring and interpretation
-
-For each candidate, we sum log probabilities of its characters plus a final dot, conditional on BOS and the full prompt. Prompt likelihood is excluded. EOS is not scored. The dot marks the end of the candidate word and sentence. This differs from the old pilot's trailing-space boundary, so do not compare its raw scores directly with those from this evaluation.
-
-The main paired measure is:
-
-    past_cue_shift = [log P(past_form + dot | past_context)
-                     - log P(present_form + dot | past_context)]
-                   - [log P(past_form + dot | present_context)
-                     - log P(present_form + dot | present_context)]
-
-Positive means the past cue moves preference toward the past form compared with the present cue. It does not require the model to change its winning candidate. A perfectly uniform character model has zero shift even if a short past form wins in both contexts. Matching candidates reduces fixed length/prior confounds; it does not remove all context, token-length or lexical effects.
-
-Outputs:
-- paired_summary.csv: mean_past_cue_shift, positive_cue_shift_rate, and rates of choosing both context-appropriate forms. Report regular/irregular separately.
-- paired_results.csv: the same measures for each verb/template/checkpoint.
-- context_summary.csv: raw_accuracy separately in past and present contexts, winning error rates, and mean-score diagnostic accuracy.
-- context_choices.csv: per-context choices, past-versus-present log odds, and overregularised-versus-correct-past log odds.
-- candidate_scores.csv: raw log scores, mean per-character scores including the dot, and probabilities relative to the supplied candidates.
-- evaluation_metadata.json: exact checkpoint paths, condition, steps, vocabulary size, saved validation losses, scoring definition and the CSV's hash.
-
-Both-context correctness is strict: the correct past must win in the past context and the present must win in the present context. The version called past_vs_present compares only these two candidates; all_candidates also checks the irregular error alternative. Positive shift alone is weaker than both-context correctness.
-
-Mean per-character scores are a secondary length diagnostic, not probabilities of full words. Do not select whichever metric looks better after seeing results. Relative candidate probabilities are normalised over our choices, not all possible continuations. Overregularisation rate 0 means no error candidate wins; its relative probability or log odds can still change.
-
-## Limitations to keep in the report
-
-This is a NEW constructed development set after inspecting the previous pilot. It is not an untouched confirmatory test. Have a Dutch speaker review naturalness, forms and cue interpretation, then freeze a separate final set before final reporting.
-
-The contexts use gisteren and nu. Time adverbs are cues rather than absolute grammatical guarantees: Dutch discourse and tense use are more flexible than a forced-choice test. Two templates per verb are correlated and should not be treated as 40 independent verbs. Inspect results by verb and repeat across seeds. Unknown words and low-frequency forms still matter. The script does not test children's errors, free generation or novel-verb generalisation.
-
-Uniform choice gives 1/2 or 1/3 accuracy for two or three candidates, but that is not a sufficient baseline for a language model with length/frequency preferences. Do not call a declining irregular curve childlike overregularisation without supporting error-type and per-verb evidence.
-
-## Validation performed
-
-Python syntax, CSV schema and unique IDs, exactly matched cue pairs, no repeated candidate in prompts, score-index alignment, numerical stability, summary calculations, a uniform length-biased null with zero cue shift, and a synthetic context-sensitive example were checked. PyTorch execution against your real checkpoints was not run in the creation environment, which lacks PyTorch and your weights. The script uses strict model-state loading and records checkpoint identity for verification.
+- **Training data**: only adult utterances from the CHILDES child-directed speech in BabyLM-nld (Model A, as in the proposal). Model B replaces half of that speech with children's books at the same character budget, to test whether more simple past input changes the picture.
+- **Selection**: hidden size, learning rate, dropout and the number of epochs are chosen on speech validation loss only. The evaluation prompts are never used to tune anything and never occur in the training text.
+- **Three probe types**: (1) simple past in paired *gisteren* / *nu* contexts, analysed with a past-cue shift that cancels fixed length and frequency preferences; (2) participles (*gelopen* vs *geloopt*), where candidates have near-equal length, as the proposal's fallback for the rarity of the simple past in speech; (3) nonce verbs absent from all training text.
+- **Child benchmark**: target-child utterances are never used in training. Overregularised spellings are generated per verb, and spellings adults use (real words such as *geweest*) are dropped. Results are reported for all children and for typically developing monolingual children.

@@ -7,3 +7,4 @@ seaborn>=0.13,<1
 jupyterlab>=4.0,<5
 ipykernel>=6.0,<7
 pypdf>=6.0,<7
+scipy>=1.11,<2

@@ -1,0 +1,10 @@
+test,condition,verb_class,verb_seed_runs,u_shape_rate,dip_rate,u_in_2plus_seeds_or_single_seed_run,fisher_p_u_shape_irregular_vs_regular,fisher_p_dip_irregular_vs_regular,fisher_p_u_shape_vs_shuffled_11_epochs
+participle,speech_only,irregular,147,0.047619047619047616,0.5578231292517006,,0.2770515261750748,0.006591199390811378,
+participle,speech_only,regular,72,0.013888888888888888,0.3611111111111111,,0.2770515261750748,0.006591199390811378,
+participle,speech_only_30_epochs,irregular,49,0.10204081632653061,0.9795918367346939,"dragen, duiken, grijpen, knijpen, weten",0.6564787597462289,0.24998392179561382,
+participle,speech_only_30_epochs,regular,24,0.041666666666666664,0.9166666666666666,wonen,0.6564787597462289,0.24998392179561382,
+participle,speech_only_age_ordered,irregular,147,0.08843537414965986,0.673469387755102,"fluiten, helpen",0.5915519450694757,7.853537546970624e-05,
+participle,speech_only_age_ordered,regular,72,0.05555555555555555,0.3888888888888889,,0.5915519450694757,7.853537546970624e-05,
+simple_past,speech_only,irregular,147,0.07482993197278912,0.7619047619047619,"blijven, helpen",,,
+simple_past,speech_only_30_epochs,irregular,49,0.16326530612244897,0.9591836734693877,"blijven, drinken, hangen, helpen, knijpen, schrijven, vliegen, zwemmen",,,0.0925337180613984
+simple_past,speech_only_age_ordered,irregular,147,0.10204081632653061,0.782312925170068,"blijven, helpen, slapen",,,0.5384860788217773

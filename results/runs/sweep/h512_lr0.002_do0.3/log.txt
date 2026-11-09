@@ -1,0 +1,13 @@
+step 0 epoch 0.000 speech_val 4.3512 books_val 4.3492 (22s)
+step 4466 epoch 1.000 speech_val 1.1538 books_val 2.4063 (161s)
+step 8932 epoch 2.000 speech_val 1.1184 books_val 2.4719 (301s)
+step 13398 epoch 3.000 speech_val 1.1040 books_val 2.5306 (434s)
+step 17864 epoch 4.000 speech_val 1.0969 books_val 2.6127 (567s)
+step 22330 epoch 5.000 speech_val 1.0927 books_val 2.6565 (701s)
+step 26796 epoch 6.000 speech_val 1.0919 books_val 2.7144 (839s)
+step 31262 epoch 7.000 speech_val 1.0899 books_val 2.7680 (974s)
+step 35728 epoch 8.000 speech_val 1.0884 books_val 2.8090 (1110s)
+step 40194 epoch 9.000 speech_val 1.0904 books_val 2.8775 (1253s)
+step 44660 epoch 10.000 speech_val 1.0885 books_val 2.9345 (1394s)
+Early stopping after epoch 10
+Done in 1394 seconds

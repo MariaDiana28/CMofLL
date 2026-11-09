@@ -1,0 +1,95 @@
+lemma,verb_class,present,past,participle,stem,voice,aux,complement,past_error,participle_error,participle_error2
+lopen,irregular,loopt,liep,gelopen,loop,t,is,naar huis,loopte,geloopt,
+slapen,irregular,slaapt,sliep,geslapen,slaap,t,heeft,in bed,slaapte,geslaapt,
+eten,irregular,eet,at,gegeten,eet,t,heeft,een appel,eette,geëet,
+drinken,irregular,drinkt,dronk,gedronken,drink,t,heeft,een glas melk,drinkte,gedrinkt,
+zingen,irregular,zingt,zong,gezongen,zing,d,heeft,een liedje,zingde,gezingd,
+springen,irregular,springt,sprong,gesprongen,spring,d,is,over de plas,springde,gespringd,
+vallen,irregular,valt,viel,gevallen,val,d,is,op de grond,valde,gevald,
+komen,irregular,komt,kwam,gekomen,kom,d,is,op bezoek,komde,gekomd,
+kijken,irregular,kijkt,keek,gekeken,kijk,t,heeft,naar de vogels,kijkte,gekijkt,
+lezen,irregular,leest,las,gelezen,lees,d,heeft,een boek,leesde,geleesd,
+geven,irregular,geeft,gaf,gegeven,geef,d,heeft,een kus aan mama,geefde,gegeefd,
+nemen,irregular,neemt,nam,genomen,neem,d,heeft,een koekje,neemde,geneemd,
+liggen,irregular,ligt,lag,gelegen,lig,d,heeft,op de bank,ligde,geligd,
+vliegen,irregular,vliegt,vloog,gevlogen,vlieg,d,is,naar de boom,vliegde,gevliegd,
+zwemmen,irregular,zwemt,zwom,gezwommen,zwem,d,heeft,in het zwembad,zwemde,gezwemd,
+rijden,irregular,rijdt,reed,gereden,rijd,d,heeft,op zijn fiets,rijdde,gerijd,
+blijven,irregular,blijft,bleef,gebleven,blijf,d,is,thuis,blijfde,geblijfd,
+kruipen,irregular,kruipt,kroop,gekropen,kruip,t,is,onder de tafel,kruipte,gekruipt,
+bijten,irregular,bijt,beet,gebeten,bijt,t,heeft,in zijn boterham,bijtte,gebijt,
+breken,irregular,breekt,brak,gebroken,breek,t,heeft,een glas,breekte,gebreekt,
+schrijven,irregular,schrijft,schreef,geschreven,schrijf,d,heeft,een brief,schrijfde,geschrijfd,
+vinden,irregular,vindt,vond,gevonden,vind,d,heeft,een mooie steen,vindde,gevind,
+helpen,irregular,helpt,hielp,geholpen,help,t,heeft,zijn zusje,helpte,gehelpt,
+roepen,irregular,roept,riep,geroepen,roep,t,heeft,de hond,roepte,geroept,
+schieten,irregular,schiet,schoot,geschoten,schiet,t,heeft,de bal in het doel,schiette,geschiet,
+trekken,irregular,trekt,trok,getrokken,trek,t,heeft,aan het touw,trekte,getrekt,
+sluiten,irregular,sluit,sloot,gesloten,sluit,t,heeft,het raam,sluitte,gesluit,
+krijgen,irregular,krijgt,kreeg,gekregen,krijg,d,heeft,een cadeautje,krijgde,gekrijgd,
+brengen,irregular,brengt,bracht,gebracht,breng,d,heeft,de krant,brengde,gebrengd,
+denken,irregular,denkt,dacht,gedacht,denk,t,heeft,aan oma,denkte,gedenkt,
+kopen,irregular,koopt,kocht,gekocht,koop,t,heeft,een ijsje,koopte,gekoopt,
+zoeken,irregular,zoekt,zocht,gezocht,zoek,t,heeft,zijn schoen,zoekte,gezoekt,
+weten,irregular,weet,wist,geweten,weet,t,heeft,het antwoord,weette,geweet,
+vangen,irregular,vangt,ving,gevangen,vang,d,heeft,de bal,vangde,gevangd,
+hangen,irregular,hangt,hing,gehangen,hang,d,heeft,aan het klimrek,hangde,gehangd,
+dragen,irregular,draagt,droeg,gedragen,draag,d,heeft,een zware tas,draagde,gedraagd,
+stelen,irregular,steelt,stal,gestolen,steel,d,heeft,een snoepje,steelde,gesteeld,
+spreken,irregular,spreekt,sprak,gesproken,spreek,t,heeft,met de juf,spreekte,gespreekt,
+glijden,irregular,glijdt,gleed,gegleden,glijd,d,is,van de glijbaan,glijdde,geglijd,
+fluiten,irregular,fluit,floot,gefloten,fluit,t,heeft,op zijn fluitje,fluitte,gefluit,
+knijpen,irregular,knijpt,kneep,geknepen,knijp,t,heeft,in mijn arm,knijpte,geknijpt,
+schrikken,irregular,schrikt,schrok,geschrokken,schrik,t,is,van de hond,schrikte,geschrikt,
+blazen,irregular,blaast,blies,geblazen,blaas,d,heeft,op zijn toeter,blaasde,geblaasd,
+wijzen,irregular,wijst,wees,gewezen,wijs,d,heeft,naar de maan,wijsde,gewijsd,
+snijden,irregular,snijdt,sneed,gesneden,snijd,d,heeft,in zijn vinger,snijdde,gesnijd,
+liegen,irregular,liegt,loog,gelogen,lieg,d,heeft,tegen mama,liegde,geliegd,
+duiken,irregular,duikt,dook,gedoken,duik,t,is,in het water,duikte,geduikt,
+grijpen,irregular,grijpt,greep,gegrepen,grijp,t,heeft,zijn knuffel,grijpte,gegrijpt,
+kiezen,irregular,kiest,koos,gekozen,kies,d,heeft,de rode,kiesde,gekiesd,
+maken,regular,maakt,maakte,gemaakt,maak,t,heeft,een tekening,,gemaken,
+spelen,regular,speelt,speelde,gespeeld,speel,d,heeft,met de blokken,,gespelen,
+werken,regular,werkt,werkte,gewerkt,werk,t,heeft,in de tuin,,gewerken,
+wonen,regular,woont,woonde,gewoond,woon,d,heeft,in een klein huis,,gewonen,
+leren,regular,leert,leerde,geleerd,leer,d,heeft,een nieuw woord,,geleren,
+pakken,regular,pakt,pakte,gepakt,pak,t,heeft,een rode bal,,gepakken,
+praten,regular,praat,praatte,gepraat,praat,t,heeft,met opa,,gepraten,
+fietsen,regular,fietst,fietste,gefietst,fiets,t,is,naar oma,,gefietsen,
+knippen,regular,knipt,knipte,geknipt,knip,t,heeft,een plaatje,,geknippen,
+plakken,regular,plakt,plakte,geplakt,plak,t,heeft,een sticker op de deur,,geplakken,
+bouwen,regular,bouwt,bouwde,gebouwd,bouw,d,heeft,een toren,,gebouwen,
+huilen,regular,huilt,huilde,gehuild,huil,d,heeft,heel hard,,gehuilen,
+dansen,regular,danst,danste,gedanst,dans,t,heeft,met mama,,gedansen,
+poetsen,regular,poetst,poetste,gepoetst,poets,t,heeft,zijn tanden,,gepoetsen,
+stoppen,regular,stopt,stopte,gestopt,stop,t,is,met eten,,gestoppen,
+rennen,regular,rent,rende,gerend,ren,d,is,naar de deur,,gerennen,
+gooien,regular,gooit,gooide,gegooid,gooi,d,heeft,de bal in de lucht,,gegooien,
+kussen,regular,kust,kuste,gekust,kus,t,heeft,de baby,,gekussen,
+schoppen,regular,schopt,schopte,geschopt,schop,t,heeft,tegen de bal,,geschoppen,
+tekenen,regular,tekent,tekende,getekend,teken,d,heeft,een mooi huis,,getekenen,
+wandelen,regular,wandelt,wandelde,gewandeld,wandel,d,heeft,in het bos,,gewandelen,
+timmeren,regular,timmert,timmerde,getimmerd,timmer,d,heeft,aan een kastje,,getimmeren,
+zetten,regular,zet,zette,gezet,zet,t,heeft,de beker op tafel,,gezetten,
+wachten,regular,wacht,wachtte,gewacht,wacht,t,heeft,op de bus,,gewachten,
+blimpen,novel_nonce,blimpt,blimpte,geblimpt,blimp,t,heeft,heel lang,blimpde,geblimpen,geblimpd
+wuggen,novel_nonce,wugt,wugde,gewugd,wug,d,heeft,heel lang,wugte,gewuggen,gewugt
+klepen,novel_nonce,kleept,kleepte,gekleept,kleep,t,heeft,heel lang,kleepde,geklepen,gekleepd
+frokken,novel_nonce,frokt,frokte,gefrokt,frok,t,heeft,heel lang,frokde,gefrokken,gefrokd
+stuinen,novel_nonce,stuint,stuinde,gestuind,stuin,d,heeft,heel lang,stuinte,gestuinen,gestuint
+plaren,novel_nonce,plaart,plaarde,geplaard,plaar,d,heeft,heel lang,plaarte,geplaren,geplaart
+dwelen,novel_nonce,dweelt,dweelde,gedweeld,dweel,d,heeft,heel lang,dweelte,gedwelen,gedweelt
+snaffen,novel_nonce,snaft,snafte,gesnaft,snaf,t,heeft,heel lang,snafde,gesnaffen,gesnafd
+gromen,novel_nonce,groomt,groomde,gegroomd,groom,d,heeft,heel lang,groomte,gegromen,gegroomt
+blijpen,novel_nonce,blijpt,blijpte,geblijpt,blijp,t,heeft,heel lang,blijpde,geblijpen,geblijpd
+kruiven,novel_nonce,kruift,kruifde,gekruifd,kruif,d,heeft,heel lang,kruifte,gekruiven,gekruift
+trimpen,novel_nonce,trimpt,trimpte,getrimpt,trimp,t,heeft,heel lang,trimpde,getrimpen,getrimpd
+glokken,novel_nonce,glokt,glokte,geglokt,glok,t,heeft,heel lang,glokde,geglokken,geglokd
+kwanen,novel_nonce,kwaant,kwaande,gekwaand,kwaan,d,heeft,heel lang,kwaante,gekwanen,gekwaant
+spoeren,novel_nonce,spoert,spoerde,gespoerd,spoer,d,heeft,heel lang,spoerte,gespoeren,gespoert
+flenen,novel_nonce,fleent,fleende,gefleend,fleen,d,heeft,heel lang,fleente,geflenen,gefleent
+zwappen,novel_nonce,zwapt,zwapte,gezwapt,zwap,t,heeft,heel lang,zwapde,gezwappen,gezwapd
+sprieken,novel_nonce,spriekt,spriekte,gespriekt,spriek,t,heeft,heel lang,spriekde,gesprieken,gespriekd
+brolen,novel_nonce,broolt,broolde,gebroold,brool,d,heeft,heel lang,broolte,gebrolen,gebroolt
+plemmen,novel_nonce,plemt,plemde,geplemd,plem,d,heeft,heel lang,plemte,geplemmen,geplemt
+knoefen,novel_nonce,knoeft,knoefte,geknoeft,knoef,t,heeft,heel lang,knoefde,geknoefen,geknoefd

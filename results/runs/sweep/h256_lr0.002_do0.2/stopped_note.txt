@@ -1,0 +1,6 @@
+This sweep run was stopped after epoch 11 (of max 12) when the sweep driver
+exited on a sibling run's Windows shutdown crash (exit 0xC0000409, after that
+run had finished and saved). It was not rerun: its speech validation loss was
+higher than h256_lr0.001_do0.2 at every epoch from 4 onwards (epoch 11:
+1.1127 vs 1.1005), so the 12th epoch cannot change the selection. Selection
+uses the saved history.csv.

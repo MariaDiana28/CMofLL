@@ -1,0 +1,4 @@
+start h256_lr0.001_do0.2
+start h256_lr0.002_do0.2
+done h256_lr0.001_do0.2 exit 3221226505
+h256_lr0.001_do0.2 failed; see its log
